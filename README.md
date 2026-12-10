@@ -7,7 +7,7 @@
 📍 Cali, Valle del Cauca, Colombia · Disponible para trabajo remoto
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-juan--roserodev.github.io-0A66C2?style=flat&logo=githubpages&logoColor=white)](https://juan-roserodev.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-david--reyes--dev-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-reyes-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-juan--roserodev-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-roserodev)
 [![CV](https://img.shields.io/badge/CV-Descargar_PDF-2B2B2B?style=flat&logo=readthedocs&logoColor=white)](https://juan-roserodev.github.io/Resources/CV_Juan_David_Rosero_Reyes.pdf)
 [![Email](https://img.shields.io/badge/Email-juan.rosero21%40hotmail.com-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:juan.rosero21@hotmail.com)
 [![Gmail](https://img.shields.io/badge/Gmail-juan.rosero.dev%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:juan.rosero.dev@gmail.com)
@@ -110,12 +110,12 @@ Organizadas según mi nivel real de uso. Las voy moviendo de grupo a medida que 
 - **Email principal:** [juan.rosero21@hotmail.com](mailto:juan.rosero21@hotmail.com)
 - **Email alterno:** [juan.rosero.dev@gmail.com](mailto:juan.rosero.dev@gmail.com)
 - **Teléfono / WhatsApp:** +57 316 327 6301
-- **LinkedIn:** [linkedin.com/in/david-reyes-dev](https://www.linkedin.com/in/david-reyes-dev)
+- **LinkedIn:** [linkedin.com/in/juan-roserodev](https://www.linkedin.com/in/juan-roserodev)
 - **Portafolio:** [juan-roserodev.github.io](https://juan-roserodev.github.io/)
 
 ## 🌐 Redes
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-reyes-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-roserodev)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/david_reyes845)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/David_Reyes160)
 
