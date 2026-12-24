@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="imagenes/portada-oscuro.png">
-  <img src="imagenes/portada-claro.png" alt="Lo que salió: Laravel 5 con 44 pruebas. Lo que entró: Laravel 13 con casi 1.000 pruebas. Al lado, dos pantallas de Mi plata.">
-</picture>
+<a href="https://juan-roserodev.github.io/"><img src="imagenes/portada.png" alt="Modernizo aplicaciones web sin romper lo que ya funciona. Abajo, mis cuatro proyectos en miniatura: los billetes de Mi plata, la paleta de Amantti, las rayas del Barça y las vocales del encriptador."></a>
 
 Hola, soy Juan David Rosero, desarrollador de software full stack de Cali, Colombia.
 
@@ -14,24 +11,35 @@ Este año pasé un sistema institucional del SENA de Laravel 5 a Laravel 13, en 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/juan-roserodev/mi-plata"><img src="https://raw.githubusercontent.com/juan-roserodev/mi-plata/main/docs/pantallas.png" alt="Cuatro pantallas de Mi plata"></a>
-      <h3><a href="https://github.com/juan-roserodev/mi-plata">Mi plata</a></h3>
+      <a href="https://juan-roserodev.github.io/mi-plata/"><img src="https://raw.githubusercontent.com/juan-roserodev/mi-plata/main/docs/pantallas.png" alt="Cuatro pantallas de Mi plata"></a>
+      <h3><a href="https://juan-roserodev.github.io/mi-plata/">Mi plata</a></h3>
       <p>App para cuadrar la plata del mes: lo que entra, lo que pago y lo que queda libre. Se instala en el celular y abre sin internet. JavaScript sin frameworks, 76 pruebas y copia opcional con Firebase.</p>
-      <p><a href="https://juan-roserodev.github.io/mi-plata/">Abrir la app</a></p>
+      <p><a href="https://juan-roserodev.github.io/mi-plata/">Abrir la app</a> | <a href="https://github.com/juan-roserodev/mi-plata">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/juan-roserodev/amantti-ecommerce-php"><img src="https://raw.githubusercontent.com/juan-roserodev/amantti-ecommerce-php/main/docs/panel.png" alt="Panel de Amantti con la lista de productos"></a>
-      <h3><a href="https://github.com/juan-roserodev/amantti-ecommerce-php">Amantti</a></h3>
-      <p>Tienda virtual en PHP y MySQL, con catálogo, carrito y panel administrativo. El rol se revisa en el servidor y las pruebas comprueban que un cliente no pueda entrar al panel.</p>
-      <p><a href="https://github.com/juan-roserodev/amantti-ecommerce-php/blob/main/Proyect-Amantti/Videos/Video-Resultado-Final.mp4">Ver el video</a></p>
+      <a href="https://juan-roserodev.github.io/amantti/"><img src="https://raw.githubusercontent.com/juan-roserodev/amantti-ecommerce-php/main/docs/captura.png" alt="Portada de Amantti: un estuche de maquillaje con ocho tonos"></a>
+      <h3><a href="https://juan-roserodev.github.io/amantti/">Amantti</a></h3>
+      <p>Tienda de maquillaje en PHP y MySQL que se recorre por tonos, con panel de administración. Los pedidos se guardan en una transacción, y las pruebas revisan permisos, totales y existencias.</p>
+      <p><a href="https://juan-roserodev.github.io/amantti/">Recorrer la tienda</a> | <a href="https://github.com/juan-roserodev/amantti-ecommerce-php">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://juan-roserodev.github.io/fc-barcelona-landing-page/"><img src="https://raw.githubusercontent.com/juan-roserodev/fc-barcelona-landing-page/main/docs/captura.png" alt="25 rayas azules y granas, una por partido"></a>
+      <h3><a href="https://juan-roserodev.github.io/fc-barcelona-landing-page/">La temporada del Barça</a></h3>
+      <p>Cada raya es un partido y su altura son los goles. También se puede armar el once y compartirlo. HTML, CSS y JavaScript. Fue mi primera página web, y la rehíce con la temporada 2026-27.</p>
+      <p><a href="https://juan-roserodev.github.io/fc-barcelona-landing-page/">Ver la temporada</a> | <a href="https://github.com/juan-roserodev/fc-barcelona-landing-page">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://juan-roserodev.github.io/text-encryptor-js/"><img src="https://raw.githubusercontent.com/juan-roserodev/text-encryptor-js/main/docs/captura.png" alt="Cinco vocales gigantes de colores y un mensaje encriptado"></a>
+      <h3><a href="https://juan-roserodev.github.io/text-encryptor-js/">Encriptador</a></h3>
+      <p>Disfraza las vocales de un mensaje para mandarlo por WhatsApp. El cifrado está separado de la pantalla y probado de ida y vuelta con 2.000 mensajes al azar.</p>
+      <p><a href="https://juan-roserodev.github.io/text-encryptor-js/">Encriptar algo</a> | <a href="https://github.com/juan-roserodev/text-encryptor-js">Código</a></p>
     </td>
   </tr>
 </table>
 
-- **[Mi portafolio](https://github.com/juan-roserodev/juan-roserodev.github.io):** Astro, TypeScript y Tailwind CSS. Se prueba y se publica solo con GitHub Actions.
-- **[AluraFlix](https://github.com/juan-roserodev/aluraflix-react-video-platform):** videos por categorías, con reproductor y formularios validados. Mi primer proyecto en React.
-- **[Encriptador de texto](https://github.com/juan-roserodev/text-encryptor-js):** cifra y descifra mensajes en el navegador, con JavaScript puro.
-- **[Página del FC Barcelona](https://github.com/juan-roserodev/fc-barcelona-landing-page):** mi primera página web.
+También: [mi portafolio](https://github.com/juan-roserodev/juan-roserodev.github.io), hecho con Astro, TypeScript y Tailwind CSS, y [AluraFlix](https://github.com/juan-roserodev/aluraflix-react-video-platform), mi primer proyecto en React.
 
 ## Con qué trabajo
 
