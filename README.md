@@ -35,18 +35,36 @@ Este año pasé un sistema institucional del SENA de Laravel 5 a Laravel 13, en 
 
 ## Con qué trabajo
 
-| | |
-|---|---|
-| **A diario** | PHP 8.4, Laravel 13, Blade, Tailwind CSS, JavaScript, HTML y CSS, SQL y MySQL, PHPUnit y Pest, PHPStan y Laravel Pint, Git y GitHub, Docker en local, Scrum |
-| **En proyectos y trabajos anteriores** | IBM Informix, Oracle, Firebase, Bootstrap, React, HubSpot, Active Directory |
-| **Aprendiendo** | Astro, TypeScript, GitHub Actions, inglés |
+<table>
+  <tr>
+    <td><b>A diario</b></td>
+    <td>PHP 8.4, Laravel 13, Blade, Tailwind CSS, JavaScript, HTML y CSS, SQL y MySQL, PHPUnit y Pest, PHPStan y Laravel Pint, Git y GitHub, Docker en local, Scrum</td>
+  </tr>
+  <tr>
+    <td><b>En proyectos y trabajos anteriores</b></td>
+    <td>IBM Informix, Oracle, Firebase, Bootstrap, React, HubSpot, Active Directory</td>
+  </tr>
+  <tr>
+    <td><b>Aprendiendo</b></td>
+    <td>Astro, TypeScript, GitHub Actions, inglés</td>
+  </tr>
+</table>
 
 ## Dónde he trabajado
 
-| | |
-|---|---|
-| **SENA, Fábrica de Software** | Programador full stack junior, agosto a diciembre de 2026 |
-| **Infomedia Service** | Ingeniero de soporte de aplicaciones N2, con SQL sobre bases de datos en producción, y agente de mesa de ayuda, noviembre de 2024 a julio de 2026 |
-| **Tecnoquímicas** | Analista de información (practicante), octubre de 2023 a abril de 2024 |
+<table>
+  <tr>
+    <td><b>SENA, Fábrica de Software</b></td>
+    <td>Programador full stack junior, agosto a diciembre de 2026</td>
+  </tr>
+  <tr>
+    <td><b>Infomedia Service</b></td>
+    <td>Ingeniero de soporte de aplicaciones N2, con SQL sobre bases de datos en producción, y agente de mesa de ayuda, noviembre de 2024 a julio de 2026</td>
+  </tr>
+  <tr>
+    <td><b>Tecnoquímicas</b></td>
+    <td>Analista de información (practicante), octubre de 2023 a abril de 2024</td>
+  </tr>
+</table>
 
 Soy tecnólogo en Análisis y Desarrollo de Sistemas de Información del SENA, y terminé el programa Front-end de Oracle Next Education con Alura Latam.
