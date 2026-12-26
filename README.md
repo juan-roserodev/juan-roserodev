@@ -39,7 +39,7 @@ Este año pasé un sistema institucional del SENA de Laravel 5 a Laravel 13, en 
   </tr>
 </table>
 
-También: [mi portafolio](https://github.com/juan-roserodev/juan-roserodev.github.io), hecho con Astro, TypeScript y Tailwind CSS, y [AluraFlix](https://github.com/juan-roserodev/aluraflix-react-video-platform), mi primer proyecto en React.
+También: [mi portafolio](https://github.com/juan-roserodev/juan-roserodev.github.io), hecho con Astro, TypeScript y Tailwind CSS.
 
 ## Con qué trabajo
 
