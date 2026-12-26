@@ -1,4 +1,4 @@
-<a href="https://juan-roserodev.github.io/"><img src="imagenes/portada.png" alt="Modernizo aplicaciones web sin romper lo que ya funciona. Abajo, mis cuatro proyectos en miniatura: los billetes de Mi plata, la paleta de Amantti, las rayas del Barça y las vocales del encriptador."></a>
+<a href="https://juan-roserodev.github.io/"><img src="imagenes/portada.png" alt="Modernizo aplicaciones web sin romper lo que ya funciona. Abajo, mis cuatro proyectos en sus carpetas: la billetera de Mi plata, la cosmetiquera de Amantti, la grada del Barça y el sobre del encriptador."></a>
 
 Hola, soy Juan David Rosero, desarrollador de software full stack de Cali, Colombia.
 
@@ -17,23 +17,23 @@ Este año pasé un sistema institucional del SENA de Laravel 5 a Laravel 13, en 
       <p><a href="https://juan-roserodev.github.io/mi-plata/">Abrir la app</a> | <a href="https://github.com/juan-roserodev/mi-plata">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://juan-roserodev.github.io/amantti/"><img src="https://raw.githubusercontent.com/juan-roserodev/amantti-ecommerce-php/main/docs/captura.png" alt="Portada de Amantti: un estuche de maquillaje con ocho tonos"></a>
+      <a href="https://juan-roserodev.github.io/amantti/"><img src="https://raw.githubusercontent.com/juan-roserodev/amantti-ecommerce-php/main/docs/captura.png" alt="Portada de Amantti: una cosmetiquera morada con el maquillaje que asoma por el cierre"></a>
       <h3><a href="https://juan-roserodev.github.io/amantti/">Amantti</a></h3>
-      <p>Tienda de maquillaje en PHP y MySQL que se recorre por tonos, con panel de administración. Los pedidos se guardan en una transacción, y las pruebas revisan permisos, totales y existencias.</p>
+      <p>Tienda de maquillaje en PHP y MySQL: uno dice con cuánto cuenta y ella muestra lo que alcanza. Trae panel de administración, los pedidos se guardan en una transacción y las pruebas revisan permisos, totales y existencias.</p>
       <p><a href="https://juan-roserodev.github.io/amantti/">Recorrer la tienda</a> | <a href="https://github.com/juan-roserodev/amantti-ecommerce-php">Código</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://juan-roserodev.github.io/fc-barcelona-landing-page/"><img src="https://raw.githubusercontent.com/juan-roserodev/fc-barcelona-landing-page/main/docs/captura.png" alt="25 rayas azules y granas, una por partido"></a>
+      <a href="https://juan-roserodev.github.io/fc-barcelona-landing-page/"><img src="https://raw.githubusercontent.com/juan-roserodev/fc-barcelona-landing-page/main/docs/captura.png" alt="Un estadio de noche: en la grada, cada partido es una columna de sillas y cada fila es un gol"></a>
       <h3><a href="https://juan-roserodev.github.io/fc-barcelona-landing-page/">La temporada del Barça</a></h3>
-      <p>Cada raya es un partido y su altura son los goles. También se puede armar el once y compartirlo. HTML, CSS y JavaScript. Fue mi primera página web, y la rehíce con la temporada 2026-27.</p>
+      <p>En computador es la grada del estadio y en celular, una bufanda que se teje partido a partido. Los resultados llegan solos: un flujo de GitHub Actions los anota y corre las pruebas antes de publicar. Fue mi primera página web.</p>
       <p><a href="https://juan-roserodev.github.io/fc-barcelona-landing-page/">Ver la temporada</a> | <a href="https://github.com/juan-roserodev/fc-barcelona-landing-page">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://juan-roserodev.github.io/text-encryptor-js/"><img src="https://raw.githubusercontent.com/juan-roserodev/text-encryptor-js/main/docs/captura.png" alt="Cinco vocales gigantes de colores y un mensaje encriptado"></a>
+      <a href="https://juan-roserodev.github.io/text-encryptor-js/"><img src="https://raw.githubusercontent.com/juan-roserodev/text-encryptor-js/main/docs/captura.png" alt="Un sobre de correo aéreo con el mensaje en clave y cinco estampillas, una por vocal"></a>
       <h3><a href="https://juan-roserodev.github.io/text-encryptor-js/">Encriptador</a></h3>
-      <p>Disfraza las vocales de un mensaje para mandarlo por WhatsApp. El cifrado está separado de la pantalla y probado de ida y vuelta con 2.000 mensajes al azar.</p>
+      <p>Cambia las vocales de un mensaje por códigos y lo manda por WhatsApp con un enlace para leerlo. El cifrado está separado de la pantalla y probado de ida y vuelta con 2.000 mensajes al azar.</p>
       <p><a href="https://juan-roserodev.github.io/text-encryptor-js/">Encriptar algo</a> | <a href="https://github.com/juan-roserodev/text-encryptor-js">Código</a></p>
     </td>
   </tr>
