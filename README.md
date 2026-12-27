@@ -1,4 +1,4 @@
-<a href="https://juan-roserodev.github.io/"><img src="imagenes/portada.png" alt="Modernizo aplicaciones web sin romper lo que ya funciona. Abajo, mis cuatro proyectos en sus carpetas: la billetera de Mi plata, la cosmetiquera de Amantti, la grada del Barça y el sobre del encriptador."></a>
+<a href="https://juan-roserodev.github.io/"><img src="imagenes/portada.png" alt="Modernizo aplicaciones web sin romper lo que ya funciona. Abajo, mis cinco proyectos en sus carpetas: la billetera de Mi plata, la cosmetiquera de Amantti, la grada del Barça, el sobre del encriptador y la caja fuerte del número secreto."></a>
 
 Hola, soy Juan David Rosero, desarrollador de software full stack de Cali, Colombia.
 
@@ -37,9 +37,21 @@ Este año pasé un sistema institucional del SENA de Laravel 5 a Laravel 13, en 
       <p><a href="https://juan-roserodev.github.io/text-encryptor-js/">Encriptar algo</a> | <a href="https://github.com/juan-roserodev/text-encryptor-js">Código</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://juan-roserodev.github.io/JuegoDelNumeroSecreto/"><img src="https://raw.githubusercontent.com/juan-roserodev/JuegoDelNumeroSecreto/main/docs/captura.png" alt="Una caja fuerte con la perilla en el 80 y el semáforo en amarillo, porque está cerca"></a>
+      <h3><a href="https://juan-roserodev.github.io/JuegoDelNumeroSecreto/">Número secreto</a></h3>
+      <p>Una caja fuerte que se abre con un número del 1 al 100. Se gira la perilla y se siguen las pistas; con siete intentos alcanza siempre, y las pruebas lo juegan con los cien números. JavaScript sin librerías.</p>
+      <p><a href="https://juan-roserodev.github.io/JuegoDelNumeroSecreto/">Jugar</a> | <a href="https://github.com/juan-roserodev/JuegoDelNumeroSecreto">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://juan-roserodev.github.io/"><img src="https://raw.githubusercontent.com/juan-roserodev/juan-roserodev.github.io/main/docs/captura.png" alt="Portada del portafolio: una pila de carpetas de colores, una por proyecto"></a>
+      <h3><a href="https://juan-roserodev.github.io/">Mi portafolio</a></h3>
+      <p>Una pila de carpetas que se abren sin JavaScript, solo con CSS. Hecho con Astro, TypeScript y Tailwind CSS, con pruebas de accesibilidad en Playwright y publicación desde GitHub Actions.</p>
+      <p><a href="https://juan-roserodev.github.io/">Abrirlo</a> | <a href="https://github.com/juan-roserodev/juan-roserodev.github.io">Código</a></p>
+    </td>
+  </tr>
 </table>
-
-También: [mi portafolio](https://github.com/juan-roserodev/juan-roserodev.github.io), hecho con Astro, TypeScript y Tailwind CSS.
 
 ## Con qué trabajo
 
